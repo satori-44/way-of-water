@@ -137,6 +137,16 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). The most valuable contributions are:
 - **Failure pattern discoveries** — domain-specific failures to add to the catalog
 - **Terrain type proposals** — if you encounter a context that doesn't fit Creative/Crisis/Exploratory/Operational
 
+## About the Author
+
+The Way of Water is part of a broader practice in **human-centered AI, knowledge synthesis, and meaning-to-action systems**. I build tools and frameworks that translate complex ideas—including cognitive, philosophical, and symbolic frameworks—into practical workflows, reflective questions, and visible next steps.
+
+This repository focuses on adaptive practice design: grounding a method in history and human behavior, synthesizing approaches, prototyping with boundaries, documenting failure-aware systems, and scaling them without losing the human element.
+
+My wider work explores personal knowledge systems, memory-aware AI, identity models, reflection engines, and creative technology. Symbolic systems such as astrology and numerology may be used as reflective design languages, never as deterministic diagnostics or substitutes for evidence and qualified advice.
+
+> **Build systems that help meaning become practice.**
+
 ## License
 
 [MIT](LICENSE) — use freely, adapt to your container.

@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/satori-44/way-of-water/main/.github/banner.jpg" alt="way-of-water banner" width="100%" />
+</p>
+
 <div align="center">
 
 # 🌊 The Way of Water V2
